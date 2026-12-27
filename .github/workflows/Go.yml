@@ -5,7 +5,6 @@ on:
     branches:
       - main
     paths:
-      - 'Go/Go-1.25/**'
       - 'Go/Go-1.26/**'
       - 'Go/Go-1.27/**'
 jobs:
